@@ -4,100 +4,110 @@
 
   <img src="https://raw.githubusercontent.com/wicky85/wicky85/main/dark.svg" width="100%" alt="Waqar Haider - AI Specialist and Founder of Wickygenius"/>
 
-  <a href="https://wickygenius.com/"><img src="https://img.shields.io/badge/Wickygenius-AI%20Technologies-6D4AFF?style=for-the-badge&logo=probot&logoColor=white" alt="Wickygenius"/></a>
-  <a href="https://github.com/wicky85"><img src="https://img.shields.io/badge/GitHub-wicky85-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
-
-  <h3>Building practical AI systems, intelligent agents, and automation that solves real problems.</h3>
+  <h1>Waqar Haider</h1>
+  <h3>AI Specialist · Agentic AI & Automation · Founder, Wickygenius</h3>
 
   <p>
-    I explore and build with Agentic AI, Python, MCP, LLM applications, workflow automation, and emerging technologies.
-    My focus is turning useful ideas into working tools and products through Wickygenius.
+    Building practical AI agents, Python automations, and MCP-powered tools.
+    Focused on turning emerging AI capabilities into useful systems for people and businesses.
+  </p>
+
+  <p>
+    <a href="https://wickygenius.com/"><img src="https://img.shields.io/badge/Explore-Wickygenius-6D4AFF?style=for-the-badge" alt="Wickygenius"/></a>
+    <a href="https://github.com/wicky85"><img src="https://img.shields.io/badge/GitHub-wicky85-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
   </p>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-- Founder of **Wickygenius AI Technologies**.
-- Focused on **Agentic AI, AI automation, Python engineering, and MCP**.
-- Exploring practical LLM applications, tool-using agents, and business workflow automation.
-- Interested in building accessible, CPU-friendly and cost-conscious AI solutions.
-- Learning by building, documenting, testing, and sharing.
+I'm Waqar Haider, an AI specialist exploring the practical side of artificial intelligence: agentic systems, intelligent automation, developer tools, and applied AI.
 
-## 🧠 Focus Areas
+As the founder of **Wickygenius AI Technologies**, I'm working toward building useful AI solutions and products, starting with automation services and growing through real-world projects.
+
+- **Core interests:** Agentic AI, AI automation, Python, MCP, LLM applications, and Web3.
+- **What I build:** AI assistants, workflow automations, integrations, prototypes, and developer tools.
+- **My approach:** Build, test, document, improve, and keep the solution practical.
+- **Current direction:** Learning and shipping agentic workflows and MCP-based applications.
+
+## 🧭 Current Focus
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Agentic_AI-7B2FF7?style=flat-square" alt="Agentic AI"/>
-  <img src="https://img.shields.io/badge/AI_Automation-2563EB?style=flat-square" alt="AI Automation"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/MCP-0F766E?style=flat-square" alt="MCP"/>
-  <img src="https://img.shields.io/badge/RAG-9333EA?style=flat-square" alt="RAG"/>
-  <img src="https://img.shields.io/badge/LLM_Applications-111827?style=flat-square" alt="LLM Applications"/>
-  <img src="https://img.shields.io/badge/Workflow_Automation-DB6D28?style=flat-square" alt="Workflow Automation"/>
-  <img src="https://img.shields.io/badge/Web3_&_Blockchain-6B46C1?style=flat-square" alt="Web3 and Blockchain"/>
+  <img src="https://img.shields.io/badge/Agentic_AI-7B2FF7?style=for-the-badge" alt="Agentic AI"/>
+  <img src="https://img.shields.io/badge/AI_Automation-2563EB?style=for-the-badge" alt="AI Automation"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Model_Context_Protocol-0F766E?style=for-the-badge" alt="MCP"/>
+  <img src="https://img.shields.io/badge/RAG-9333EA?style=for-the-badge" alt="RAG"/>
+  <img src="https://img.shields.io/badge/LLM_Apps-111827?style=for-the-badge" alt="LLM Applications"/>
 </p>
 
-## 🛠️ Technology Stack
+## 🛠️ Tools & Technologies
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,react,html,css,fastapi,flask,docker,git,github,vscode,wordpress,postgres,mysql&perline=8" alt="Technology stack"/>
-</div>
+**Languages & development**
 
-**AI & Automation:** LLM APIs, Agentic AI, MCP, RAG, n8n, prompt engineering, AI workflow design.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-**Development:** Python, JavaScript, TypeScript, REST APIs, FastAPI, Flask, React.
+**AI & automation**
 
-**Data & Infrastructure:** SQL, PostgreSQL, MySQL, Docker, Git, GitHub Actions, cloud deployment.
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-7B2FF7?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-0F766E?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-9333EA?style=flat-square)
+![LLM APIs](https://img.shields.io/badge/LLM_APIs-111827?style=flat-square)
+![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-DB6D28?style=flat-square)
 
-## 🚀 Featured Work
+*This is a working toolkit, not a claim of equal production experience across every technology.*
 
-> A selection of public learning repositories, engineering explorations, and Wickygenius projects. Some repositories are learning resources or forks; they are labelled accordingly.
+## 🚀 Selected Repositories
 
-| Project | Description |
+| Repository | What you'll find |
 |---|---|
-| [Wickygenius Agent](https://github.com/wicky85/wickgenius-agent) | Private development repository for Wickygenius agent experiments. |
-| [Learn MCP](https://github.com/wicky85/learn-mcp) | MCP learning and practical implementation exercises. |
-| [30 Agents Every AI Engineer Must Build](https://github.com/wicky85/30-Agents-Every-AI-Engineer-Must-Build) | Agentic AI learning and project exploration. |
-| [Production Agentic RAG Course](https://github.com/wicky85/production-agentic-rag-course) | Learning resources on production-oriented RAG and agent architectures. |
-| [Python AI Crash Course](https://github.com/wicky85/python-ai-crash-course) | Python and AI learning materials. |
+| [learn-mcp](https://github.com/wicky85/learn-mcp) | Hands-on learning and experiments with the Model Context Protocol. |
+| [30 Agents Every AI Engineer Must Build](https://github.com/wicky85/30-Agents-Every-AI-Engineer-Must-Build) | Agent-building practice and learning exercises. |
+| [production-agentic-rag-course](https://github.com/wicky85/production-agentic-rag-course) | Learning material on agentic RAG concepts and architectures. |
+| [python-ai-crash-course](https://github.com/wicky85/python-ai-crash-course) | Python and AI learning exercises. |
 
-## 🏢 About Wickygenius
+*Some repositories are learning resources, exercises, or forks. See each repository for its source, status, and implementation details.*
 
-**Wickygenius AI Technologies** explores practical AI solutions for people and businesses.
+## 🏢 Wickygenius AI Technologies
 
-Current areas of interest:
+**Wickygenius** is my initiative to explore and develop practical AI solutions.
 
-- AI agents and business process automation
-- AI-powered lead management and sales workflows
-- MCP tools and integrations
+Areas I'm developing:
+
+- AI agents and business workflow automation
+- MCP servers, tools, and integrations
+- Python automation and lightweight AI applications
+- AI-assisted lead management and sales workflows
 - RAG assistants and document intelligence
-- Python automation and custom AI applications
 
 🌐 **Website:** [wickygenius.com](https://wickygenius.com/)
 
-## 📚 Currently Exploring
+## 📡 What I'm Exploring
 
-- Building reliable AI agents with tool use and structured workflows.
-- Designing and implementing MCP servers and clients.
-- Evaluating RAG systems for relevance, grounding, and answer quality.
-- Building lightweight AI systems with sensible infrastructure costs.
-- Turning automation prototypes into useful business products.
+- Building reliable agents with tools, memory, and structured workflows.
+- Designing MCP servers and connecting AI models to external systems.
+- Evaluating RAG systems for useful, grounded answers.
+- Creating automation that is affordable to run and maintain.
+- Turning prototypes into dependable products.
 
 ## 🤝 Connect
 
+<p align="center">
+  <a href="https://github.com/wicky85"><img src="https://img.shields.io/badge/GitHub-wicky85-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+  <a href="https://wickygenius.com/"><img src="https://img.shields.io/badge/Website-Wickygenius-6D4AFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+</p>
+
+<p align="center">
+  Open to thoughtful collaboration, practical AI projects, and building useful things with the developer community.
+</p>
+
 <div align="center">
-
-  <a href="https://github.com/wicky85">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://wickygenius.com/">
-    <img src="https://img.shields.io/badge/Website-Wickygenius-6D4AFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
-  </a>
-
-  <p>Open to thoughtful collaboration, practical AI projects, and learning with the developer community.</p>
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:087eaa,50:24104a,100:09090f&height=100&section=footer" width="100%" alt="Footer"/>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:087eaa,50:24104a,100:09090f&height=110&section=footer" width="100%" alt="Wickygenius footer"/>
 </div>
