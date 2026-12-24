@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,45:24104a,100:087eaa&height=190&section=header&text=WAQAR%20HAIDER&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20Specialist%20%7C%20Founder%20of%20Wickygenius&descAlignY=60&descSize=16" width="100%" alt="Waqar Haider - AI Specialist and Founder of Wickygenius"/>
+  <img src="https://raw.githubusercontent.com/wicky85/wicky85/main/dark.svg" width="100%" alt="Waqar Haider - AI Specialist and Founder of Wickygenius"/>
 
   <a href="https://wickygenius.com/"><img src="https://img.shields.io/badge/Wickygenius-AI%20Technologies-6D4AFF?style=for-the-badge&logo=probot&logoColor=white" alt="Wickygenius"/></a>
   <a href="https://github.com/wicky85"><img src="https://img.shields.io/badge/GitHub-wicky85-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
